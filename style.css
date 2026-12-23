@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #04163a);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.clock {
+    width: 300px;
+    height: 300px;
+    background: white;
+    border: 8px solid #000000;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.4);
+}
+
+/* Clock Numbers */
+
+.number {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    color: #141e30;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 12px;
+}
+
+.number1 { transform: rotate(30deg); }
+.number2 { transform: rotate(60deg); }
+.number3 { transform: rotate(90deg); }
+.number4 { transform: rotate(120deg); }
+.number5 { transform: rotate(150deg); }
+.number6 { transform: rotate(180deg); }
+.number7 { transform: rotate(210deg); }
+.number8 { transform: rotate(240deg); }
+.number9 { transform: rotate(270deg); }
+.number10 { transform: rotate(300deg); }
+.number11 { transform: rotate(330deg); }
+.number12 { transform: rotate(0deg); }
+
+/* Clock Hands */
+
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    border-radius: 10px;
+    transform: translateX(-50%) rotate(0deg);
+}
+
+.hour {
+    width: 7px;
+    height: 70px;
+    background: #141e30;
+    z-index: 3;
+}
+
+.minute {
+    width: 5px;
+    height: 100px;
+    background: #2563eb;
+    z-index: 4;
+}
+
+.second {
+    width: 2px;
+    height: 115px;
+    background: red;
+    z-index: 5;
+}
+
+/* Center Point */
+
+.center {
+    width: 15px;
+    height: 15px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 6;
+} 
+
+/* Digital Clock */
+
+.digital-clock {
+    margin-top: 30px;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/*  Toggle Button */
+
+.toggle-button {
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    border: none;
+    border-radius: 25px;
+    color: #141e30;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-button:hover {
+    transform: scale(1.05);
+}
+
+/* Light Theme Mode */
+
+body.light-mode {
+    background: linear-gradient(135deg, #e0f2fe, #ffffff);
+    color: #141e30;
+}
+
+body.light-mode .clock {
+    background: #141e30;
+    border-color:#0284c7;
+}
+
+body.light-mode .number {
+    color: white;
+}
+
+body.light-mode .hour {
+    background: white;
+}
+
+body.light-mode .minute {
+    background: #38bdf8;
+}
+
+body.light-mode .digital-clock {
+    color: #141e30;
+}
