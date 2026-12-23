@@ -45,7 +45,9 @@ h1 {
     font-weight: bold;
     padding: 12px;
 }
-
+.number span {
+    display: inline-block;
+}
 .number1 { transform: rotate(30deg); }
 .number2 { transform: rotate(60deg); }
 .number3 { transform: rotate(90deg); }
@@ -59,8 +61,21 @@ h1 {
 .number11 { transform: rotate(330deg); }
 .number12 { transform: rotate(0deg); }
 
-/* Clock Hands */
+.number1 span  { transform: rotate(-30deg); }
+.number2 span  { transform: rotate(-60deg); }
+.number3 span  { transform: rotate(-90deg); }
+.number4 span  { transform: rotate(-120deg); }
+.number5 span  { transform: rotate(-150deg); }
+.number6 span  { transform: rotate(-180deg); }
+.number7 span  { transform: rotate(-210deg); }
+.number8 span  { transform: rotate(-240deg); }
+.number9 span  { transform: rotate(-270deg); }
+.number10 span { transform: rotate(-300deg); }
+.number11 span { transform: rotate(-330deg); }
+.number12 span { transform: rotate(0deg); }
 
+
+/* Clock Hands */
 .hand {
     position: absolute;
     bottom: 50%;
