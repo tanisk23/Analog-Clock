@@ -16,15 +16,15 @@ A simple and responsive **Analog Clock Web Application** built using HTML, CSS, 
 - CSS3 
 - JavaScript
 
-## 📂 Project Structure
+Project Structure
 
-```text
+
 Analog-Clock/
 │
 ├── index.html
 ├── style.css
 └── script.js
-```
+
 Live Demo link:https://analog-clock-sigma-brown.vercel.app
  Key Concepts Learned
 
