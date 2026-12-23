@@ -1,4 +1,4 @@
- Real-Time Analog Clock
+ Analog Clock
 
 A simple and responsive **Analog Clock Web Application** built using HTML, CSS, and JavaScript. It displays the current system time with moving hour, minute, and second hands in real time.
 
@@ -25,6 +25,7 @@ Analog-Clock/
 └── script.js
 
 Live Demo link:https://analog-clock-sigma-brown.vercel.app
+
  Key Concepts Learned
 
 - JavaScript Date Object.
@@ -39,4 +40,4 @@ Live Demo link:https://analog-clock-sigma-brown.vercel.app
  Author: Tanisha Kumari
  
 
-- GitHub: [@tanisk23](https://github.com/tanisk23)
+- GitHub:https://github.com/tanisk23
